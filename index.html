@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ElEmberator Keyboard · Arabic and Franco for Android</title>
+<meta name="description" content="Type in Arabic, Franco and English on Android. Explore keyboard themes, offline translation and clipboard tools. Download the signed Android APK.">
+<meta property="og:title" content="ElEmberator Keyboard · Arabic and Franco">
+<meta property="og:description" content="Preview four keyboard themes and download ElEmberator Keyboard for Android.">
+<meta property="og:image" content="https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/assets/share.png">
+<meta property="og:image:alt" content="ElEmberator Keyboard · Arabic and Franco">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/">
+<meta name="theme-color" content="#f1f6f6">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#home"><img src="assets/mark.svg" width="43" height="43" alt=""><b dir="ltr">ElEmberator Keyboard</b></a>
+<nav><a href="#features" data-ar="المزايا">Features</a><a href="#install" data-ar="التثبيت">Installation</a><a href="#faq" data-ar="الأسئلة">FAQ</a></nav>
+<button id="language" hidden lang="ar"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span>العربية</span></button>
+</div></header>
+<main id="home">
+<section class="wrap hero">
+<div class="intro">
+<div class="eyebrow"><i></i><span data-ar="متاح لأندرويد · إصدار 3.0.0">Android · Version 3.0.0</span></div>
+<h1><span data-ar="اكتب بالعربي.">Type in Arabic.</span><br><em data-ar="أو بالفرانكو.">Or Franco.</em></h1>
+<p data-ar="حوّل بين العربي والفرانكو أثناء الكتابة، وترجم رسائلك، وخصّص شكل لوحة المفاتيح على ذوقك.">Switch between Arabic and Franco as you type, translate messages, and make your keyboard feel like your own.</p>
+<a class="cta" href="https://github.com/ahmedmohamedbekhit1/elemberator-keyboard/releases/download/v3.0.0/alsarab-albaid-3.0.0-release.apk"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span data-ar="تحميل التطبيق">Download APK</span></a>
+<a class="guide" href="#install" data-ar="طريقة التثبيت">How to install</a>
+<small data-ar="أندرويد 5.0 فأحدث · ARM/ARM64 · 172 ميجابايت · GitHub">Android 5.0+ · ARM/ARM64 · 172 MB · GitHub</small>
+</div>
+<div class="showcase">
+<div class="device" dir="ltr">
+<div class="chat"><div class="bubble" lang="ar" dir="rtl">صباح الخير ☀️</div><div class="reply">saba7 el kheir <span>✓✓</span></div></div>
+<div class="keys"><img id="preview" src="assets/mocha-keyboard.png" alt="Keyboard theme preview" data-ar-alt="معاينة مظهر لوحة المفاتيح"></div>
+</div>
+<div class="picker" hidden><span data-ar="جرّب الثيمات">Preview themes</span>
+<div id="themes" dir="ltr" role="group" aria-label="Themes" data-ar-label="الثيمات">
+<button data-image="mocha-keyboard" aria-label="Midnight" data-ar-label="منتصف الليل" aria-pressed="true"></button>
+<button data-image="keyboard-light" aria-label="Peach" data-ar-label="خوخي" aria-pressed="false"></button>
+<button data-image="offline-keyboard" aria-label="Ocean" data-ar-label="المحيط" aria-pressed="false"></button>
+<button data-image="keyboard-photo" aria-label="Autumn" data-ar-label="الخريف" aria-pressed="false"></button>
+</div></div>
+</div>
+</section>
+<section id="features"><div class="wrap">
+<h2 data-ar="أدواتك على لوحة المفاتيح">More at your fingertips</h2>
+<div class="grid">
+  <article>
+    <img src="assets/keyboard.svg" alt="" width="44" height="44">
+    <h3 data-ar="العربي والفرانكو">Arabic &amp; Franco</h3>
+    <p data-ar="اضغط على FR للكتابة بالفرانكو مباشرة. اضغط مطولًا لتحويل النص في أي اتجاه ومراجعة النتيجة.">Tap FR to turn Arabic into Franco as you type. Hold it to convert a draft in either direction and review the result.</p>
+  </article>
+  <article>
+    <img src="assets/translate.svg" alt="" width="44" height="44">
+    <h3 data-ar="ترجم داخل المحادثة">Translate in place</h3>
+    <p data-ar="حدّد عبارة أو ترجم السطر الحالي، وراجع الترجمة قبل استبدال النص.">Select a phrase or translate the current line. Review the translation before replacing your words.</p>
+  </article>
+  <article>
+    <img src="assets/themes.svg" alt="" width="44" height="44">
+    <h3 data-ar="لوحة على ذوقك">Make it yours</h3>
+    <p data-ar="اختر ثيمًا، أو عدّل شكل الأزرار، أو استخدم صورتك المفضلة خلفية للوحة المفاتيح.">Choose a theme, adjust the keys or use a favorite photo as your keyboard background.</p>
+  </article>
+  <article>
+    <img src="assets/clipboard.svg" alt="" width="44" height="44">
+    <h3 data-ar="حافظة للنصوص والصور">Text &amp; image history</h3>
+    <p data-ar="فعّل سجل الحافظة لاستخدام النصوص المنسوخة مرة أخرى. يمكنك تفعيل حفظ الصور بشكل منفصل.">Turn on clipboard history to reuse copied text. Enable images separately to keep picture previews too.</p>
+  </article>
+  <article>
+    <img src="assets/mic.svg" alt="" width="44" height="44">
+    <h3 data-ar="الكتابة بالصوت">Voice typing</h3>
+    <p data-ar="اضغط على الميكروفون للإملاء بلغة لوحة المفاتيح باستخدام خدمة التعرّف على الكلام في أندرويد.">Tap the microphone to dictate in your keyboard language through your Android speech service.</p>
+  </article>
+  <article>
+    <img src="assets/text-tools.svg" alt="" width="44" height="44">
+    <h3 data-ar="عبّر بطريقتك">Express yourself</h3>
+    <p data-ar="اصنع زخارف بالحروف العربية والإيموجي أو استخدم ملصقًا من الحزم الثلاث المرفقة.">Create text art from Arabic letters and emoji, or add a sticker from the three included packs.</p>
+  </article>
+</div>
+</div></section>
+<section class="wrap" id="install"><div class="panel">
+<div><h2 data-ar="ابدأ الكتابة">Start typing</h2><a class="cta" href="https://github.com/ahmedmohamedbekhit1/elemberator-keyboard/releases/download/v3.0.0/alsarab-albaid-3.0.0-release.apk"><span data-ar="تحميل التطبيق">Download APK</span></a></div>
+<ol>
+<li><b data-ar="ثبّت التطبيق">Install the app</b><p data-ar="افتح ملف APK بعد تحميله. إذا طلب أندرويد إذنًا، اسمح للمتصفح بالتثبيت ثم ألغِ الإذن بعد الانتهاء.">Open the downloaded APK. If Android asks, allow your browser to install it, then turn that permission off again.</p></li>
+<li><b data-ar="فعّل لوحة المفاتيح">Enable the keyboard</b><p data-ar="افتح تطبيق ElEmberator Keyboard واتبع التعليمات لتفعيله في إعدادات لوحة المفاتيح.">Open ElEmberator Keyboard and follow the prompts to enable it in Android’s keyboard settings.</p></li>
+<li><b data-ar="اخترها وابدأ">Choose it and type</b><p data-ar="ارجع للتطبيق واختر ElEmberator Keyboard من القائمة. يمكنك التبديل في أي وقت.">Return to the app and select ElEmberator Keyboard from the picker. You can switch back anytime.</p></li>
+</ol></div></section>
+<section id="faq" class="wrap">
+<h2 data-ar="أسئلة شائعة">Common questions</h2>
+<details><summary data-ar="هل أحتاج إلى الإنترنت؟">Can I type offline?</summary><p data-ar="نعم. تعمل الكتابة والفرانكو بدون إنترنت. على أندرويد 6 فأحدث، حمّل حزم اللغات أول مرة لاستخدام الترجمة دون اتصال. قد تحتاج الكتابة الصوتية إلى الإنترنت.">Yes. Typing and Franco conversion work offline. On Android 6 or later, download language packs once to translate offline. Voice typing may require a connection.</p></details>
+<details><summary data-ar="كيف أتحكم في خصوصيتي؟">How do I control my privacy?</summary><p data-ar="وضع التصفح الخفي يوقف تعلّم الكلمات وتسجيل الحافظة مؤقتًا. قد ترسل خدمة التعرف على الكلام الصوت إلى خوادمها.">Incognito pauses learning and clipboard recording. Your speech recognition service may send audio to its servers.</p><p data-ar="تتم الترجمة على الجهاز. قد تتصل خدمة Google لتنزيل حزم اللغة وإرسال إحصاءات الاستخدام والأداء.">Translation runs on your device. Google’s translation service can connect to download language packs and report usage and performance metrics.</p></details>
+<details><summary data-ar="هل يمكنني تحديث نسختي الحالية؟">Can I update an existing installation?</summary><p data-ar="هذا الملف موقّع بمفتاح الإنتاج. احتفظ بنسخة احتياطية قبل التحديث. إذا اختلف التوقيع فلا تحذف التطبيق، لأن ذلك يمسح بياناتك المحلية.">This APK updates production installations with the same signature. Back up your settings first. If Android reports a signature mismatch, keep your existing app installed to avoid losing local data.</p><a href="https://github.com/ahmedmohamedbekhit1/elemberator-keyboard/releases/tag/v3.0.0" data-ar="تفاصيل الإصدار وبصمة الملف">Release notes and checksum</a></details>
+</section>
+</main>
+<footer><div class="wrap bar"><b dir="ltr">ElEmberator Keyboard</b><a href="https://github.com/ahmedmohamedbekhit1/elemberator-keyboard">GitHub ↗</a></div></footer>
+</body></html>
