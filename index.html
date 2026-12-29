@@ -13,13 +13,13 @@
 <meta property="og:url" content="https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/">
 <meta name="theme-color" content="#f1f6f6">
 <link rel="icon" href="assets/mark.svg">
-<link rel="stylesheet" href="style.css">
-<script defer src="app.js"></script>
+<link rel="stylesheet" href="style.css?v=3">
+<script defer src="app.js?v=3"></script>
 </head>
 <body>
 <header><div class="wrap bar">
 <a class="brand" href="#home"><img src="assets/mark.svg" width="43" height="43" alt=""><b dir="ltr">ElEmberator Keyboard</b></a>
-<nav><a href="#features" data-ar="المزايا">Features</a><a href="#install" data-ar="التثبيت">Installation</a><a href="#faq" data-ar="الأسئلة">FAQ</a></nav>
+<nav><a href="#tour" data-ar="جولة">Tour</a><a href="#features" data-ar="المزايا">Features</a><a href="#install" data-ar="التثبيت">Installation</a><a href="#faq" data-ar="الأسئلة">FAQ</a></nav>
 <button id="language" hidden lang="ar"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span>العربية</span></button>
 </div></header>
 <main id="home">
@@ -32,9 +32,14 @@
 <a class="guide" href="#install" data-ar="طريقة التثبيت">How to install</a>
 <small data-ar="أندرويد 5.0 فأحدث · ARM/ARM64 · 172 ميجابايت · GitHub">Android 5.0+ · ARM/ARM64 · 172 MB · GitHub</small>
 </div>
-<div class="showcase">
+<div class="showcase" data-skin="midnight-cyan">
 <div class="device" dir="ltr">
-<div class="chat"><div class="bubble" lang="ar" dir="rtl">صباح الخير ☀️</div><div class="reply">saba7 el kheir <span>✓✓</span></div></div>
+<div class="chat"><div class="bubble" lang="ar" dir="rtl">صباح الخير ☀️</div><div class="reply"><span id="franco">saba7 el kheir</span> <span class="ticks" aria-hidden="true">✓✓</span></div></div>
+<div class="suggestions" lang="ar" dir="rtl" role="group" aria-label="Try a sample phrase in Franco" data-ar-label="جرّب عبارة بالفرانكو">
+<button aria-pressed="true" data-franco="saba7 el kheir" data-emoji="☀️">صباح الخير</button>
+<button aria-pressed="false" data-franco="ezzayak" data-emoji="👋">إزيك</button>
+<button aria-pressed="false" data-franco="7abibi" data-emoji="💚">حبيبي</button>
+</div>
 <div class="keys"><img id="preview" src="assets/midnight-cyan.png" alt="Keyboard theme preview" data-ar-alt="معاينة مظهر لوحة المفاتيح"></div>
 </div>
 <div class="picker" hidden>
@@ -45,38 +50,133 @@
 </div></div>
 </div>
 </section>
+<div class="wrap hint"><span data-ar="تجربة تفاعلية · اضغط على عبارة فوق المفاتيح لمعاينتها بالفرانكو.">Interactive demo · Tap a phrase above the keys to preview it in Franco.</span></div>
+<section id="tour" class="wrap">
+<div class="tourhead">
+  <div><div class="kicker" data-ar="جولة داخل التطبيق">Inside the app</div>
+  <h2 data-ar="من الفكرة إلى الرسالة">From idea to message</h2></div>
+  <div class="arrows">
+    <button id="back" aria-label="Previous feature" data-ar-label="الميزة السابقة"><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+    <button id="next" aria-label="Next feature" data-ar-label="الميزة التالية"><svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+  </div>
+</div>
+<div class="tourNav" role="group" aria-label="Choose a walkthrough" data-ar-label="اختر جولة">
+<button aria-pressed="true" data-ar="التصميم">Design</button>
+<button aria-pressed="false" data-ar="الملصقات">Stickers</button>
+<button aria-pressed="false" data-ar="الحافظة">Clipboard</button>
+<button aria-pressed="false" data-ar="الزخرفة">Text art</button>
+</div>
+<div id="slides" aria-live="polite">
+  <div class="slide">
+    <div class="shot"><img src="assets/studio-typing-final.png" alt="Theme editor with live keyboard preview" data-ar-alt="محرر الثيمات مع معاينة لوحة المفاتيح"></div>
+    <div class="explain">
+      <div class="kicker" dir="ltr">01 / 04</div>
+      <h3 data-ar="صمّم لوحة مفاتيحك">Design your own keyboard</h3>
+      <p data-ar="اختر صورة أو لونًا للخلفية، ثم عدّل شكل الأزرار وصوتها. راجع وضوح الحروف والمسافات في المعاينة قبل الحفظ.">Choose a photo or a solid color, then adjust how each key looks and sounds. The live preview lets you check contrast and spacing before saving.</p>
+      <ol>
+        <li data-ar="افتح الثيمات واختر إنشاء.">Open Themes and choose Create.</li>
+        <li data-ar="عدّل شكل الأزرار والخلفية.">Use Keys and Backdrop to adjust the style.</li>
+        <li data-ar="جرّب تأثيرات الكتابة واحفظ الثيم في تصاميمي.">Try the typing effects and save to My designs.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="slide">
+    <div class="shot"><img src="assets/sticker-maker.png" alt="Sticker editor with a cat sticker and audio controls" data-ar-alt="محرر ملصقات مع ملصق قطة وأدوات للتحكم في الصوت"></div>
+    <div class="explain">
+      <div class="kicker" dir="ltr">02 / 04</div>
+      <h3 data-ar="أضف صوتًا لملصقك">Give a sticker a voice</h3>
+      <p data-ar="ابدأ بصورة أو بلقطة من فيديو. عدّل القص وأضف تعليقًا وجرّب الصوت قبل المشاركة. يعتمد تشغيل الصوت على التطبيق المستقبِل.">Start with a photo or a video frame. Adjust the crop, add a caption and preview a sound before sharing. Sound playback depends on the receiving app.</p>
+      <ol>
+        <li data-ar="افتح الأدوات ثم الملصقات واضغط على علامة الجمع.">Open Tools → Stickers and tap the plus sign.</li>
+        <li data-ar="اختر الصورة واضبط حجمها ومكانها.">Choose your image and adjust its size and position.</li>
+        <li data-ar="استمع للصوت ثم احفظ الملصق في حزمتك.">Preview the sound, then save to your pack.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="slide">
+    <div class="shot"><img src="assets/clipboard-new.png" alt="Pinned notes and copied text in clipboard history" data-ar-alt="نصوص وملاحظات مثبّتة في سجل الحافظة"></div>
+    <div class="explain">
+      <div class="kicker" dir="ltr">03 / 04</div>
+      <h3 data-ar="عباراتك المهمة في متناولك">Keep useful snippets close</h3>
+      <p data-ar="ثبّت عنوان التوصيل أو ردًا تستخدمه كثيرًا. حفظ الصور اختياري، ويمكنك الاحتفاظ بالنصوص وحدها.">Pin a delivery address or a reply you use often. Image history has a separate switch, so you can keep text without saving pictures.</p>
+      <ol>
+        <li data-ar="اضغط مطولًا على مفتاح الحافظة لتفعيل السجل.">Hold the clipboard key to enable history.</li>
+        <li data-ar="انسخ ملاحظة واضغط على الدبوس لتثبيتها.">Copy a note and tap its pin to keep it.</li>
+        <li data-ar="اضغط على صورة محفوظة لنسخها مجددًا، ثم الصقها في تطبيق يدعم الصور.">Tap a saved image to copy it again, then paste into a compatible app.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="slide">
+    <div class="shot"><img src="assets/arabic-art.png" alt="Arabic text rendered in heart emoji" data-ar-alt="نص عربي مرسوم برموز القلوب"></div>
+    <div class="explain">
+      <div class="kicker" dir="ltr">04 / 04</div>
+      <h3 data-ar="ارسم كلماتك بالإيموجي">Draw words with emoji</h3>
+      <p data-ar="حوّل تحية قصيرة إلى رسم من القلوب أو النجوم أو أي إيموجي تختاره. شاهد شكلها قبل إدراجها.">Turn a short greeting into a pattern of hearts, stars or any emoji you choose. The preview shows the shape before you insert it.</p>
+      <ol>
+        <li data-ar="افتح مولّد نصوص الإيموجي وأدخل كلمة قصيرة.">Open Text Emoji Generator and enter a short word.</li>
+        <li data-ar="اختر الإيموجي وحدّد الارتفاع.">Choose an emoji and set the height.</li>
+        <li data-ar="اختر العرض التلقائي للحفاظ على تناسق الحروف العربية المتصلة.">Use automatic width for joined Arabic letters.</li>
+      </ol>
+    </div>
+  </div>
+</div>
+</section>
 <section id="features"><div class="wrap">
-<h2 data-ar="أدواتك على لوحة المفاتيح">More at your fingertips</h2>
+<div class="kicker" data-ar="أثناء الكتابة">Everyday typing</div><h2 data-ar="أدواتك على لوحة المفاتيح">More at your fingertips</h2>
 <div class="grid">
   <article>
     <img src="assets/keyboard.svg" alt="" width="44" height="44">
-    <h3 data-ar="العربي والفرانكو">Arabic &amp; Franco</h3>
-    <p data-ar="اضغط على FR للكتابة بالفرانكو مباشرة. اضغط مطولًا لتحويل النص في أي اتجاه ومراجعة النتيجة.">Tap FR to turn Arabic into Franco as you type. Hold it to convert a draft in either direction and review the result.</p>
+    <h3 data-ar="الفرانكو بطريقتك">Your own Franco spellings</h3>
+    <p data-ar="احفظ اسمًا مثل زيزو ↔ zizo لتستخدم طريقة الكتابة التي يعرفها أصدقاؤك.">Save a nickname like zizo ↔ زيزو so you can use the spelling your friends recognize.</p>
+    <details>
+      <summary data-ar="طريقة الاستخدام">How to use it</summary>
+      <p data-ar="من إعدادات التنبؤ اختر كلمات الفرانكو. أضف الكلمة العربية وطريقة كتابتها بالحروف اللاتينية. اضغط على أي زوج لتعديله. لا تُحذف كلماتك المخصصة عند إعادة ضبط التهجئات المتعلّمة.">Open prediction settings and choose Franco words. Add the Arabic word and its Latin spelling. Tap a saved pair to edit it. Resetting learned spellings keeps these custom pairs.</p>
+    </details>
   </article>
   <article>
     <img src="assets/translate.svg" alt="" width="44" height="44">
     <h3 data-ar="ترجم داخل المحادثة">Translate in place</h3>
-    <p data-ar="حدّد عبارة أو ترجم السطر الحالي، وراجع الترجمة قبل استبدال النص.">Select a phrase or translate the current line. Review the translation before replacing your words.</p>
+    <p data-ar="ترجم عبارة محدّدة أو السطر الحالي وراجع الترجمة قبل استبدال النص.">Translate a selection or the current line, then make edits before replacing the original.</p>
+    <details>
+      <summary data-ar="طريقة الاستخدام">How to use it</summary>
+      <p data-ar="على أندرويد 6 فأحدث، اضغط على ع A واختر لغتين ثم الترجمة باستخدام Google. نزّل الحزم المطلوبة ثم اضغط على الترجمة مرة أخرى.">On Android 6 or later, tap ع A, pick two languages and choose Translate with Google. Download missing packs when prompted. Tap Translate again after the download finishes.</p>
+    </details>
   </article>
   <article>
-    <img src="assets/themes.svg" alt="" width="44" height="44">
-    <h3 data-ar="لوحة على ذوقك">Make it yours</h3>
-    <p data-ar="اختر ثيمًا، أو عدّل شكل الأزرار، أو استخدم صورتك المفضلة خلفية للوحة المفاتيح.">Choose a theme, adjust the keys or use a favorite photo as your keyboard background.</p>
+    <img src="assets/gesture.svg" alt="" width="44" height="44">
+    <h3 data-ar="٣٢ إجراءً للسحب">32 swipe actions</h3>
+    <p data-ar="خصّص كل اتجاه للسحب باختصار مثل إظهار صف الأرقام أو تشغيل وضع اليد الواحدة.">Give each swipe direction a shortcut, from showing the number row to switching on one-handed mode.</p>
+    <details>
+      <summary data-ar="طريقة الاستخدام">How to use it</summary>
+      <p data-ar="في إعدادات الإيماءات اختر اتجاهًا وحدّد له إجراءً. جرّب السحب واضبط الحساسية بما يناسبك. يمكنك تخصيص أحد الاتجاهات لتشغيل وضع التصفح الخفي.">In gesture settings, choose a direction and assign an action. Try a swipe, then adjust sensitivity to suit the way you type. Assign Incognito to a swipe for quick privacy control.</p>
+    </details>
   </article>
   <article>
-    <img src="assets/clipboard.svg" alt="" width="44" height="44">
-    <h3 data-ar="حافظة للنصوص والصور">Text &amp; image history</h3>
-    <p data-ar="فعّل سجل الحافظة لاستخدام النصوص المنسوخة مرة أخرى. يمكنك تفعيل حفظ الصور بشكل منفصل.">Turn on clipboard history to reuse copied text. Enable images separately to keep picture previews too.</p>
+    <img src="assets/privacy.svg" alt="" width="44" height="44">
+    <h3 data-ar="أوقف التعلّم مؤقتًا">Pause learning</h3>
+    <p data-ar="فعّل وضع التصفح الخفي لإيقاف تعلّم الكلمات وتسجيل الحافظة أثناء الكتابة.">Turn on Incognito to pause keyboard learning and clipboard recording while you type.</p>
+    <details>
+      <summary data-ar="طريقة الاستخدام">How to use it</summary>
+      <p data-ar="اضغط على زر التصفح الخفي مرة أخرى لاستعادة إعداداتك المعتادة. لحذف عناصر محفوظة سابقًا افتح سجل الحافظة وامسح العناصر التي لم تعد تحتاج إليها.">Tap the Incognito control again to return to your normal settings. To remove items already saved, open clipboard history and clear the entries you no longer want.</p>
+    </details>
   </article>
   <article>
     <img src="assets/mic.svg" alt="" width="44" height="44">
-    <h3 data-ar="الكتابة بالصوت">Voice typing</h3>
-    <p data-ar="اضغط على الميكروفون للإملاء بلغة لوحة المفاتيح باستخدام خدمة التعرّف على الكلام في أندرويد.">Tap the microphone to dictate in your keyboard language through your Android speech service.</p>
+    <h3 data-ar="اكتب ردك بصوتك">Dictate a reply</h3>
+    <p data-ar="اضغط على الميكروفون للإملاء بلغة لوحة المفاتيح عبر خدمة التعرّف على الكلام في أندرويد.">Tap the microphone to dictate in your keyboard language using Android’s speech service.</p>
+    <details>
+      <summary data-ar="طريقة الاستخدام">How to use it</summary>
+      <p data-ar="فعّل الكتابة الصوتية واسمح باستخدام الميكروفون عند الطلب. راجع النص عند عودة لوحة المفاتيح. تختلف اللغات المدعومة والحاجة إلى الإنترنت حسب مزوّد الخدمة.">Enable voice typing and allow microphone access when prompted. Check the text when the keyboard returns. Language support and network use depend on the speech provider.</p>
+    </details>
   </article>
   <article>
     <img src="assets/text-tools.svg" alt="" width="44" height="44">
-    <h3 data-ar="عبّر بطريقتك">Express yourself</h3>
-    <p data-ar="اصنع زخارف بالحروف العربية والإيموجي أو استخدم ملصقًا من الحزم الثلاث المرفقة.">Create text art from Arabic letters and emoji, or add a sticker from the three included packs.</p>
+    <h3 data-ar="نصوص ورموز سريعة">Quick text &amp; symbols</h3>
+    <p data-ar="اضغط مطولًا على ل في لوحة العربية لإدراج نص سريع، أو على النقطة لاختيار رمز.">Hold ل on the Arabic layout for quick text, or hold the period to pick a symbol.</p>
+    <details>
+      <summary data-ar="طريقة الاستخدام">How to use it</summary>
+      <p data-ar="خصّص خانات علامات الترقيم الأربع عشرة بالرموز التي تستخدمها كثيرًا. للرسائل الأطول، ثبّت ردودك المفضلة في الحافظة لتصل إليها بسرعة.">Customize the 14 punctuation slots with symbols you use often. For longer messages, pin favorite replies in the clipboard so they stay within reach.</p>
+    </details>
   </article>
 </div>
 </div></section>
