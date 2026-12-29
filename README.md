@@ -1,49 +1,82 @@
-<p align="center"><img src="assets/mark.svg" width="96" height="96" alt=""></p>
+<p align="center"><img src="assets/mark.svg" width="84" height="84" alt=""></p>
 
 <h1 align="center">ElEmberator Keyboard</h1>
 
-<p align="center">Arabic, English and Franco typing for Android<br>لوحة مفاتيح عربية وإنجليزية وفرانكو لأندرويد</p>
-
 <p align="center">
-  <a href="https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/">Explore the keyboard</a> ·
-  <a href="https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/?lang=ar">الموقع بالعربية</a> ·
-  <a href="https://github.com/ahmedmohamedbekhit1/elemberator-keyboard/releases/download/v3.0.0/alsarab-albaid-3.0.0-release.apk"><strong>Download APK · 3.0.0</strong></a> ·
-  <a href="https://github.com/ahmedmohamedbekhit1/elemberator-keyboard/releases/download/v3.0.0/SHA256SUMS.txt">SHA-256</a>
+  Arabic, English and Franco for Android<br>
+  اكتب بالعربي والإنجليزي والفرانكو على أندرويد
 </p>
 
-Write **صباح الخير** in Arabic or **saba7 el kheir** in Franco, the style of writing Arabic with Latin letters and numbers. ElEmberator Keyboard lets you switch between the two as you type, review a translation before sending it, and keep frequently used phrases close at hand.
+<p align="center">
+  <a href="https://github.com/ahmedmohamedbekhit1/elemberator-keyboard/releases/download/v3.0.0/alsarab-albaid-3.0.0-release.apk"><strong>Download APK · 3.0.0</strong></a> &nbsp; · &nbsp;
+  <a href="https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/?lang=en">Try the preview</a> &nbsp; · &nbsp;
+  <a href="https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/?lang=ar">جرّب لوحة المفاتيح</a> &nbsp; · &nbsp;
+  <a href="#بالعربية">دليل التثبيت</a>
+</p>
 
-[Browse 15 app screens in light and dark mode](https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/#gallery) · [جولة مصوّرة داخل التطبيق](https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/?lang=ar#gallery)
+Type **صباح الخير** and see **saba7 el kheir** as you write. ElEmberator Keyboard converts Arabic to Franco, a way of writing Arabic with Latin letters and numbers. Hold **FR** to review a draft in either direction before you replace it.
 
-## What you can do
+<p align="center">
+  <a href="https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/#screen-translate"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/translate-dark.png">
+    <img src="assets/translate-light.png" width="29%" alt="Arabic keyboard with on-device translation controls">
+  </picture></a>
+  <a href="https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/#screen-keyeditor"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/keyeditor-dark.png">
+    <img src="assets/keyeditor-light.png" width="29%" alt="Arabic keys and typing settings in the theme editor">
+  </picture></a>
+  <a href="https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/#screen-stickers"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stickers-dark.png">
+    <img src="assets/stickers-light.png" width="29%" alt="Sticker packs and sound options">
+  </picture></a>
+</p>
 
-| Feature | How to use it |
+<p align="center">
+  <a href="https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/#screen-translate">Translation</a> ·
+  <a href="https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/#screen-keyeditor">Theme editor</a> ·
+  <a href="https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/#screen-stickers">Stickers</a> ·
+  <a href="https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/#gallery">All 15 screens</a>
+</p>
+
+## Get started
+
+**Android 5.0 or later · ARM and ARM64 · 172 MB**
+
+1. [Download the signed APK](https://github.com/ahmedmohamedbekhit1/elemberator-keyboard/releases/download/v3.0.0/alsarab-albaid-3.0.0-release.apk) on your Android device and open it. If Android asks, allow installation from your browser. You can turn that permission off afterward.
+2. Open **ElEmberator Keyboard** and tap **Enable keyboard**. Turn it on in Android’s keyboard settings.
+3. Return to the app, tap **Choose active keyboard**, and select **ElEmberator Keyboard**. Open a message and try **FR**.
+
+On a computer? [Open the installation guide](https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/?lang=en#install) and scan the QR code with your phone.
+
+**Updating?** Back up your settings first. The APK uses the original project filename and production signing key. If Android reports a signature mismatch, keep your current installation. Uninstalling removes local data.
+
+[Release notes and known limitations](https://github.com/ahmedmohamedbekhit1/elemberator-keyboard/releases/tag/v3.0.0) · [SHA-256 checksum](https://github.com/ahmedmohamedbekhit1/elemberator-keyboard/releases/download/v3.0.0/SHA256SUMS.txt)
+
+## Make it yours
+
+| I want to… | Try this |
 | --- | --- |
-| Arabic and Franco | Tap **FR** for live conversion. Hold it to preview a draft or selected text in either direction. Save your preferred spellings in **Franco words**. |
-| Offline translation | Tap **ع A** to translate a selection or the current line. Download language packs once, then translate on your device. Requires Android 6 or later. |
-| Clipboard | Hold the clipboard key to enable history. Pin text you reuse and opt in separately to save copied images. |
-| Themes and gestures | Change key colors, use a photo background, or assign swipe shortcuts for one-handed typing and other tools. |
-| Stickers and text art | Choose from three included sticker packs, create your own stickers, or turn a phrase into Arabic lettering or emoji art. |
-| Voice typing | Tap the microphone to dictate using the keyboard language and your Android speech service. |
-
-## Install on Android
-
-**Version 3.0.0 · 172 MB · Android 5.0 or later · ARM and ARM64**
-
-1. [Download the signed APK](https://github.com/ahmedmohamedbekhit1/elemberator-keyboard/releases/download/v3.0.0/alsarab-albaid-3.0.0-release.apk) and open it. If prompted, allow your browser to install the app. You can remove this permission afterward.
-2. Open **ElEmberator Keyboard** and follow the prompts to enable it in Android’s on-screen keyboard settings.
-3. Return to the app and select **ElEmberator Keyboard** in the keyboard picker. Open a message to try it.
-
-**Updating from an earlier version?** Back up your settings first. This release updates installations signed with the same production key. If you use a compatibility or debug build and Android reports a signature mismatch, keep the existing installation. Uninstalling removes local data.
+| Save a nickname like **zizo ↔ زيزو** | Open [Word suggestion settings](https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/#screen-words) and choose **Franco words**. |
+| Translate a message | Select text and tap **ع A**. Download the language packs once, then [translate offline](https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/#screen-translate) on Android 6 or later. |
+| Keep a reply handy | Hold the clipboard key, enable history and pin a reply. Enable copied images separately. [Customize the clipboard](https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/#screen-clips). |
+| Change the keyboard’s look | Open [My themes](https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/#screen-themes), choose a design or tap **+**. Preview [tap effects](https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/#screen-motion) before saving. |
+| Reach a tool with one swipe | Assign a shortcut in [Gestures](https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/#screen-gestures). Try one-handed mode or the number row. |
+| Make a greeting with emoji | Open the text tools, choose [Text Emoji Generator](https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/#screen-art) and enter a short word. |
 
 ## Privacy and offline use
 
-Typing and Franco conversion work offline. Incognito pauses keyboard learning and clipboard recording. Google’s translation SDK can connect for language downloads and usage metrics. Voice typing may send audio to your speech provider. Online themes and optional sticker catalogs require a connection.
+Typing and Franco conversion work offline. Incognito pauses keyboard learning and clipboard recording. Google’s translation SDK can connect to download language packs and report usage metrics. Your speech provider may receive audio when you dictate. Online themes and optional sticker catalogs need a connection.
 
 ## بالعربية
 
-اكتب بالعربية أو بالفرانكو، وراجع الترجمة قبل إرسال الرسالة. اضغط على **FR** للتحويل أثناء الكتابة، أو اضغط مطولًا لمعاينة النص وتحويله في الاتجاهين. يمكنك تخصيص شكل المفاتيح وتثبيت العبارات المتكررة في الحافظة.
+اكتب **صباح الخير** وشاهدها بالفرانكو **saba7 el kheir** أثناء الكتابة. اضغط مطولًا على **FR** لمعاينة التحويل في الاتجاهين قبل استبدال النص.
 
-[حمّل التطبيق](https://github.com/ahmedmohamedbekhit1/elemberator-keyboard/releases/download/v3.0.0/alsarab-albaid-3.0.0-release.apk) ثم افتحه وفعّل **ElEmberator Keyboard** في إعدادات لوحة المفاتيح. ارجع إلى التطبيق واخترها من قائمة لوحات المفاتيح. إذا اختلف توقيع النسخة عند التحديث، لا تحذف النسخة الحالية حتى لا تفقد بياناتك.
+1. [حمّل ملف التطبيق](https://github.com/ahmedmohamedbekhit1/elemberator-keyboard/releases/download/v3.0.0/alsarab-albaid-3.0.0-release.apk) وافتحه على جهاز أندرويد. إذا طلب المتصفح إذن التثبيت، يمكنك إلغاء الإذن بعد الانتهاء.
+2. افتح **ElEmberator Keyboard** وفعّلها من إعدادات لوحة المفاتيح.
+3. ارجع إلى التطبيق واخترها من قائمة لوحات المفاتيح، ثم افتح محادثة لتجربتها.
 
-[Release notes and known limitations · تفاصيل الإصدار](https://github.com/ahmedmohamedbekhit1/elemberator-keyboard/releases/tag/v3.0.0)
+احفظ التهجئات التي تفضّلها من [إعدادات الاقتراحات](https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/?lang=ar#screen-words)، أو جرّب [محرّر الثيمات](https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/?lang=ar#screen-keyeditor). تعمل الكتابة والفرانكو دون إنترنت، ويمكنك الترجمة دون اتصال بعد تنزيل حزم اللغات على أندرويد 6 فأحدث.
+
+قبل التحديث احتفظ بنسخة احتياطية من إعداداتك. إذا اختلف توقيع التطبيق فلا تحذف النسخة الحالية حتى لا تفقد بياناتك.
+
+[جولة في ١٥ شاشة](https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/?lang=ar#gallery) · [دليل التثبيت](https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/?lang=ar#install) · [تفاصيل الإصدار](https://github.com/ahmedmohamedbekhit1/elemberator-keyboard/releases/tag/v3.0.0)
