@@ -13,28 +13,31 @@
 <meta property="og:url" content="https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/">
 <meta name="theme-color" content="#f1f6f6">
 <link rel="icon" href="assets/mark.svg">
-<link rel="stylesheet" href="style.css?v=5">
-<script defer src="app.js?v=5"></script>
+<link rel="stylesheet" href="style.css?v=6">
+<script defer src="app.js?v=6"></script>
 </head>
 <body>
+<a class="skip" href="#home" data-ar="انتقل إلى المحتوى">Skip to content</a>
 <header><div class="wrap bar">
 <a class="brand" href="#home"><img src="assets/mark.svg" width="43" height="43" alt=""><b dir="ltr">ElEmberator Keyboard</b></a>
-<nav><a href="#tour" data-ar="جولة">Tour</a><a href="#features" data-ar="المزايا">Features</a><a href="#install" data-ar="التثبيت">Installation</a><a href="#gallery" data-ar="الصور">Gallery</a></nav>
+<nav id="sections" aria-label="Site navigation" data-ar-label="أقسام الموقع"><a href="#tour" data-ar="جولة">Tour</a><a href="#features" data-ar="المزايا">Features</a><a href="#gallery" data-ar="الصور">Gallery</a><a href="#install" data-ar="التثبيت">Install</a><a href="#faq" data-ar="الأسئلة">FAQ</a></nav>
 <button id="mode" aria-label="Toggle dark mode" data-ar-label="تبديل الوضع الداكن" aria-pressed="false" hidden>
 <svg class="moon" viewBox="0 0 24 24"><path d="M21 14A9.2 9.2 0 0 1 10 3a9.1 9.1 0 1 0 11 11Z"/></svg>
 <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></svg>
 </button>
 <button id="language" hidden lang="ar"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span>العربية</span></button>
+<button hidden id="menu" aria-label="Site menu" data-ar-label="قائمة الموقع" aria-expanded="false" aria-controls="sections"><svg viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></svg></button>
 </div></header>
-<main id="home">
+<main id="home" tabindex="-1">
 <section class="wrap hero">
 <div class="intro">
 <div class="eyebrow"><i></i><span data-ar="متاح لأندرويد · إصدار 3.0.0">Android · Version 3.0.0</span></div>
 <h1><span data-ar="اكتب بالعربي.">Type in Arabic.</span><br><em data-ar="أو بالفرانكو.">Or Franco.</em></h1>
-<p data-ar="حوّل بين العربي والفرانكو أثناء الكتابة، وترجم رسائلك، وخصّص شكل لوحة المفاتيح على ذوقك.">Switch between Arabic and Franco as you type, translate messages, and make your keyboard feel like your own.</p>
+<p data-ar="اكتب بالعربي وشاهد كلماتك بالفرانكو أثناء الكتابة. ترجم ردودك، وثبّت عباراتك المفضلة، وصمّم لوحة مفاتيحك.">Write in Arabic and see your words in Franco as you type. Translate a reply, pin a favorite phrase, or design your own keyboard.</p>
 <a class="cta" href="https://github.com/ahmedmohamedbekhit1/elemberator-keyboard/releases/download/v3.0.0/alsarab-albaid-3.0.0-release.apk"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span data-ar="تحميل التطبيق">Download APK</span></a>
 <a class="guide" href="#install" data-ar="طريقة التثبيت">How to install</a>
 <small data-ar="أندرويد 5.0 فأحدث · ARM/ARM64 · 172 ميجابايت · GitHub">Android 5.0+ · ARM/ARM64 · 172 MB · GitHub</small>
+<a class="phoneLink" href="#install"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h4m-7 3v1h3m4 0h-1"/></svg><span data-ar="امسح الرمز بهاتفك">Scan with your phone</span></a>
 </div>
 <div class="showcase" data-skin="midnight-cyan">
 <div class="device" dir="ltr">
@@ -208,22 +211,29 @@
 <button id="later" aria-label="Next screens" data-ar-label="الشاشات التالية"><svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
 </div></div>
 <p data-ar="اسحب لتصفّح الشاشات واضغط للتكبير. بدّل المظهر من أعلى الصفحة لمشاهدة الوضعين الفاتح والداكن.">Swipe to browse, tap to enlarge, or switch the site appearance to see the app in light and dark modes.</p>
+<div class="filters" role="group" aria-label="Filter screenshots" data-ar-label="تصفية الصور" hidden>
+<button aria-pressed="true" data-filter="all" data-ar="الكل">All</button>
+<button aria-pressed="false" data-filter="setup" data-ar="الإعداد">Setup</button>
+<button aria-pressed="false" data-filter="typing" data-ar="الكتابة">Typing</button>
+<button aria-pressed="false" data-filter="design" data-ar="التصميم">Design</button>
+<button aria-pressed="false" data-filter="tools" data-ar="الأدوات">Tools</button>
+</div>
 <div class="filmstrip">
-<button><img loading="lazy" data-screen="welcome" src="assets/welcome-light.png" width="720" height="1600" alt=""><span data-ar="الترحيب">Welcome</span></button>
-<button><img loading="lazy" data-screen="dashboard" src="assets/dashboard-light.png" width="720" height="1600" alt=""><span data-ar="الرئيسية">Dashboard</span></button>
-<button><img loading="lazy" data-screen="languages" src="assets/languages-light.png" width="720" height="1600" alt=""><span data-ar="اللغات">Languages</span></button>
-<button><img loading="lazy" data-screen="settings" src="assets/settings-light.png" width="720" height="1600" alt=""><span data-ar="الإعدادات">Settings</span></button>
-<button><img loading="lazy" data-screen="type" src="assets/type-light.png" width="720" height="1600" alt=""><span data-ar="الكتابة">Typing</span></button>
-<button><img loading="lazy" data-screen="words" src="assets/words-light.png" width="720" height="1600" alt=""><span data-ar="الفرانكو والاقتراحات">Franco & suggestions</span></button>
-<button><img loading="lazy" data-screen="translate" src="assets/translate-light.png" width="720" height="1600" alt=""><span data-ar="الترجمة">Translation</span></button>
-<button><img loading="lazy" data-screen="gestures" src="assets/gestures-light.png" width="720" height="1600" alt=""><span data-ar="الإيماءات">Gestures</span></button>
-<button><img loading="lazy" data-screen="layout" src="assets/layout-light.png" width="720" height="1600" alt=""><span data-ar="التخطيط">Layout</span></button>
-<button><img loading="lazy" data-screen="themes" src="assets/themes-light.png" width="720" height="1600" alt=""><span data-ar="الثيمات">Themes</span></button>
-<button><img loading="lazy" data-screen="keyeditor" src="assets/keyeditor-light.png" width="720" height="1600" alt=""><span data-ar="محرّر الثيمات">Theme editor</span></button>
-<button><img loading="lazy" data-screen="motion" src="assets/motion-light.png" width="720" height="1600" alt=""><span data-ar="تأثيرات اللمس">Tap effects</span></button>
-<button><img loading="lazy" data-screen="clips" src="assets/clips-light.png" width="720" height="1600" alt=""><span data-ar="الحافظة">Clipboard</span></button>
-<button><img loading="lazy" data-screen="stickers" src="assets/stickers-light.png" width="720" height="1600" alt=""><span data-ar="حزم الملصقات">Sticker packs</span></button>
-<button><img loading="lazy" data-screen="art" src="assets/art-light.png" width="720" height="1600" alt=""><span data-ar="زخرفة الإيموجي">Emoji art</span></button>
+<button data-category="setup"><img loading="lazy" data-screen="welcome" src="assets/welcome-light.png" width="720" height="1600" alt=""><span data-ar="الترحيب">Welcome</span></button>
+<button data-category="setup"><img loading="lazy" data-screen="dashboard" src="assets/dashboard-light.png" width="720" height="1600" alt=""><span data-ar="الرئيسية">Dashboard</span></button>
+<button data-category="setup"><img loading="lazy" data-screen="languages" src="assets/languages-light.png" width="720" height="1600" alt=""><span data-ar="اللغات">Languages</span></button>
+<button data-category="setup"><img loading="lazy" data-screen="settings" src="assets/settings-light.png" width="720" height="1600" alt=""><span data-ar="الإعدادات">Settings</span></button>
+<button data-category="typing"><img loading="lazy" data-screen="type" src="assets/type-light.png" width="720" height="1600" alt=""><span data-ar="الكتابة">Typing</span></button>
+<button data-category="typing"><img loading="lazy" data-screen="words" src="assets/words-light.png" width="720" height="1600" alt=""><span data-ar="الفرانكو والاقتراحات">Franco & suggestions</span></button>
+<button data-category="typing"><img loading="lazy" data-screen="translate" src="assets/translate-light.png" width="720" height="1600" alt=""><span data-ar="الترجمة">Translation</span></button>
+<button data-category="typing"><img loading="lazy" data-screen="gestures" src="assets/gestures-light.png" width="720" height="1600" alt=""><span data-ar="الإيماءات">Gestures</span></button>
+<button data-category="typing"><img loading="lazy" data-screen="layout" src="assets/layout-light.png" width="720" height="1600" alt=""><span data-ar="التخطيط">Layout</span></button>
+<button data-category="design"><img loading="lazy" data-screen="themes" src="assets/themes-light.png" width="720" height="1600" alt=""><span data-ar="الثيمات">Themes</span></button>
+<button data-category="design"><img loading="lazy" data-screen="keyeditor" src="assets/keyeditor-light.png" width="720" height="1600" alt=""><span data-ar="محرّر الثيمات">Theme editor</span></button>
+<button data-category="design"><img loading="lazy" data-screen="motion" src="assets/motion-light.png" width="720" height="1600" alt=""><span data-ar="تأثيرات اللمس">Tap effects</span></button>
+<button data-category="tools"><img loading="lazy" data-screen="clips" src="assets/clips-light.png" width="720" height="1600" alt=""><span data-ar="الحافظة">Clipboard</span></button>
+<button data-category="tools"><img loading="lazy" data-screen="stickers" src="assets/stickers-light.png" width="720" height="1600" alt=""><span data-ar="حزم الملصقات">Sticker packs</span></button>
+<button data-category="tools"><img loading="lazy" data-screen="art" src="assets/art-light.png" width="720" height="1600" alt=""><span data-ar="زخرفة الإيموجي">Emoji art</span></button>
 </div>
 <dialog id="viewer" aria-labelledby="caption">
 <div class="viewerTop"><b id="caption" aria-live="polite"></b><button id="dismiss" aria-label="Close" data-ar-label="إغلاق">×</button></div>
@@ -235,7 +245,11 @@
 </div></dialog>
 </section>
 <section class="wrap" id="install"><div class="panel">
-<div><h2 data-ar="ابدأ الكتابة">Start typing</h2><a class="cta" href="https://github.com/ahmedmohamedbekhit1/elemberator-keyboard/releases/download/v3.0.0/alsarab-albaid-3.0.0-release.apk"><span data-ar="تحميل التطبيق">Download APK</span></a></div>
+<div class="installIntro"><h2 data-ar="ابدأ الكتابة">Start typing</h2>
+<p data-ar="الإصدار 3.0.0 · أندرويد 5.0 فأحدث">Version 3.0.0 · Android 5.0+</p><a class="cta" href="https://github.com/ahmedmohamedbekhit1/elemberator-keyboard/releases/download/v3.0.0/alsarab-albaid-3.0.0-release.apk"><span data-ar="تحميل التطبيق">Download APK</span></a>
+<div class="handoff"><img id="qr" src="assets/install-en.png" width="144" height="144" alt="QR code to open the installation guide" data-ar-alt="رمز لفتح دليل التثبيت"><p data-ar="وجّه كاميرا هاتف أندرويد نحو الرمز لفتح صفحة التثبيت.">Scan with your Android camera to open this guide on your phone.</p></div>
+<a class="checksum" href="https://github.com/ahmedmohamedbekhit1/elemberator-keyboard/releases/download/v3.0.0/SHA256SUMS.txt" data-ar="تنزيل بصمة SHA-256">Download SHA-256 checksum</a>
+</div>
 <ol>
 <li><b data-ar="ثبّت التطبيق">Install the app</b><p data-ar="افتح ملف APK بعد تحميله. إذا طلب أندرويد إذنًا، اسمح للمتصفح بالتثبيت ثم ألغِ الإذن بعد الانتهاء.">Open the downloaded APK. If Android asks, allow your browser to install it, then turn that permission off again.</p></li>
 <li><b data-ar="فعّل لوحة المفاتيح">Enable the keyboard</b><p data-ar="افتح تطبيق ElEmberator Keyboard واتبع التعليمات لتفعيله في إعدادات لوحة المفاتيح.">Open ElEmberator Keyboard and follow the prompts to enable it in Android’s keyboard settings.</p></li>

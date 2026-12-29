@@ -321,3 +321,62 @@ body:has(dialog[open]){overflow:hidden}
 .guide,footer a{display:inline-flex;align-items:center;min-height:44px}
 #mode:focus-visible,#language:focus-visible{outline-offset:3px}
 @media(max-width:380px){.fontPick{font-size:14px}}
+
+/* Keep navigation and appearance controls accessible as the tour scrolls. */
+html{scroll-padding-top:94px}
+main:focus{outline:none}
+.skip{position:fixed;z-index:10;top:8px;inset-inline-start:5%;padding:10px 18px;background:var(--surface);transform:translateY(-150%)}
+.skip:focus{transform:none}
+header{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+@supports (backdrop-filter:blur(20px)){
+ header{background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:saturate(155%) blur(20px)}
+}
+@media(prefers-reduced-transparency:reduce){header{background:var(--paper);backdrop-filter:none}}
+header .bar{min-height:74px;position:relative}
+nav a{position:relative}
+nav [aria-current]::after{content:"";position:absolute;inset-inline:0;bottom:0;height:3px;background:var(--teal);border-radius:3px}
+#menu{display:none}
+.phoneLink,.checksum{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:15px;font-weight:600}
+.phoneLink{margin-top:6px;text-decoration:none}
+.phoneLink:hover{text-decoration:underline}
+.phoneLink svg{width:18px;height:18px}
+.installIntro>p{margin-top:10px;color:#c5d8d8}
+.installIntro .cta{margin-top:20px}
+.handoff{display:flex;gap:16px;align-items:center;margin-top:24px}
+.handoff img{width:144px;height:144px;border-radius:13px;background:white}
+.handoff p{color:#e0efef;font-size:16px;line-height:1.5}
+.checksum{color:#9df6e7;margin-top:8px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 12px}
+.filters button{min-height:44px;min-width:46px;border-radius:22px;padding:7px 18px;font-size:15px;font-weight:600;color:var(--detail);background:var(--surface);border:1px solid var(--line)}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:transparent}
+.filters button[aria-pressed=true]:before{content:"✓";margin-inline-end:5px}
+.filmstrip button[hidden],.filters[hidden]{display:none}
+.arrows button:disabled{opacity:.42;cursor:default;background:var(--surface);color:var(--detail)}
+@media(max-width:1050px){
+ header .bar{gap:8px}
+ #sections{gap:16px}
+ .handoff{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:930px){
+ #menu:not([hidden]){display:grid;place-items:center;flex:none;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:var(--surface)}
+ #sections{display:none}
+ #sections.open{display:grid;position:absolute;top:calc(100% + 4px);inset-inline:0;gap:0;padding:8px 20px 12px;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 14px 40px #04151726}
+ #sections a{min-height:48px}
+ #sections [aria-current]::after{inset-inline-start:auto;top:calc(50% - 4px);width:8px;height:8px;border-radius:50%}
+}
+@media(max-width:760px){
+ .phoneLink,.handoff{display:none}
+ .installIntro .cta{display:flex;width:fit-content}
+ .filters{gap:6px}
+ .filters button{font-size:14px;padding-inline:13px}
+ header .bar{min-height:66px;gap:5px}
+ html{scroll-padding-top:80px}
+}
+@media(max-width:370px){
+ header .wrap{width:96%}
+ header .bar{gap:3px}
+ .brand{gap:5px}
+ .brand b{font-size:13px;max-width:86px}
+ #language{font-size:13px;padding-inline:7px}
+}
+@media(max-height:480px){header{position:relative}#sections.open{max-height:65vh;overflow:auto}}

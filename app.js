@@ -3,6 +3,7 @@ toggle.hidden = false;
 document.querySelector('.picker').hidden = false;
 const englishTitle = document.title;
 function language(ar) {
+  document.querySelector('#qr').src = ar ? 'assets/install-ar.png' : 'assets/install-en.png';
   document.documentElement.lang = ar ? 'ar' : 'en';
   document.documentElement.dir = ar ? 'rtl' : 'ltr';
   document.title = ar ? 'ElEmberator Keyboard · لوحة مفاتيح عربية وفرانكو لأندرويد' : englishTitle;
@@ -114,7 +115,26 @@ mode.onclick = () => {
 preference.addEventListener('change', appearance);
 appearance();
 const strip = document.querySelector('.filmstrip');
-const frames = [...strip.querySelectorAll('button')];
+const allFrames = [...strip.querySelectorAll('button')];
+let frames = allFrames;
+const filters = document.querySelector('.filters');
+filters.hidden = false;
+function selectCategory(category) {
+  for (const button of filters.children) button.setAttribute('aria-pressed',String(button.dataset.filter === category));
+  for (const frame of allFrames) frame.hidden = category !== 'all' && category !== frame.dataset.category;
+  frames = allFrames.filter(frame => !frame.hidden);
+  strip.scrollLeft = 0;
+  updateArrows();
+}
+for (const filter of filters.children) filter.onclick = () => selectCategory(filter.dataset.filter);
+function updateArrows() {
+  const offset = Math.abs(strip.scrollLeft);
+  document.querySelector('#earlier').disabled = offset < 2;
+  document.querySelector('#later').disabled = offset + strip.clientWidth >= strip.scrollWidth - 2;
+}
+strip.addEventListener('scroll',updateArrows,{passive:true});
+new ResizeObserver(updateArrows).observe(strip);
+
 const viewer = document.querySelector('#viewer');
 const rtl = () => document.documentElement.dir === 'rtl';
 let frameIndex = 0;
@@ -128,8 +148,8 @@ function viewFrame(index) {
   large.alt = title;
   large.src = screen.querySelector('img').src;
 }
-frames.forEach((screen, i) => screen.onclick = () => {
-  viewFrame(i);
+allFrames.forEach(screen => screen.onclick = () => {
+  viewFrame(frames.indexOf(screen));
   viewer.showModal();
 });
 document.querySelector('#dismiss').onclick = () => viewer.close();
@@ -151,5 +171,46 @@ let swipeStart;
 viewer.addEventListener('touchstart', e => { swipeStart = e.touches[0].clientX; }, {passive:true});
 viewer.addEventListener('touchend', e => {
   const distance = e.changedTouches[0].clientX - swipeStart;
-  if (Math.abs(distance) > 60) viewFrame(frameIndex + (distance > 0 === rtl() ? 1 : -1));
+  if (Math.abs(distance) > 60) viewFrame(frameIndex + ((distance > 0) === rtl() ? 1 : -1));
 }, {passive:true});
+
+const menu = document.querySelector('#menu');
+const navigation = document.querySelector('#sections');
+menu.hidden = false;
+function menuState(open) {
+  menu.setAttribute('aria-expanded', String(open));
+  navigation.classList.toggle('open', open);
+}
+menu.onclick = () => {
+  const open = menu.getAttribute('aria-expanded') !== 'true';
+  menuState(open);
+  if (open) navigation.querySelector('a').focus();
+};
+document.addEventListener('click', event => {
+  if (!menu.contains(event.target)) menuState(false);
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && navigation.classList.contains('open')) {
+    menuState(false);
+    menu.focus();
+  }
+});
+document.addEventListener('focusin', event => {
+  if (!menu.contains(event.target) && !navigation.contains(event.target)) menuState(false);
+});
+const sections = [...navigation.querySelectorAll('a')];
+function markSection() {
+  const active = sections.filter(link => document.querySelector(link.hash).getBoundingClientRect().top <= 125).pop();
+  for (const link of sections) {
+    if (link === active) link.setAttribute('aria-current','location');
+    else link.removeAttribute('aria-current');
+  }
+}
+document.addEventListener('scroll',markSection,{passive:true});
+markSection();
+const deepLink = allFrames.find(frame => location.hash === '#screen-' + frame.querySelector('img').dataset.screen);
+if (deepLink) {
+  document.querySelector('#gallery').scrollIntoView({behavior:'instant'});
+  deepLink.click();
+  viewer.addEventListener('close', () => history.replaceState(null,'','#gallery'), {once:true});
+}
