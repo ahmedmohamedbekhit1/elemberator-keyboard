@@ -80,3 +80,13 @@ Typing and Franco conversion work offline. Incognito pauses keyboard learning an
 قبل التحديث احتفظ بنسخة احتياطية من إعداداتك. إذا اختلف توقيع التطبيق فلا تحذف النسخة الحالية حتى لا تفقد بياناتك.
 
 [جولة في ١٥ شاشة](https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/?lang=ar#gallery) · [دليل التثبيت](https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/?lang=ar#install) · [تفاصيل الإصدار](https://github.com/ahmedmohamedbekhit1/elemberator-keyboard/releases/tag/v3.0.0)
+
+## License
+
+© 2026 Ahmed ElEmberator. All rights reserved.
+
+You may download and use the official app and share links to it. The [proprietary license](LICENSE) covers original project material. Third-party components retain their own licenses.
+
+يمكنك تنزيل التطبيق الرسمي واستخدامه ومشاركة روابطه. يسري [الترخيص الخاص](LICENSE) على المواد الأصلية للمشروع، وتظل مكوّنات الجهات الأخرى خاضعة لتراخيصها الخاصة.
+
+Website font licenses · [Alexandria](fonts/Alexandria-OFL.txt) · [IBM Plex Sans Arabic](fonts/IBMPlexSansArabic-OFL.txt) · [Noto Kufi Arabic](fonts/NotoKufiArabic-OFL.txt) · [Reem Kufi](fonts/ReemKufi-OFL.txt)
