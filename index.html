@@ -13,13 +13,17 @@
 <meta property="og:url" content="https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/">
 <meta name="theme-color" content="#f1f6f6">
 <link rel="icon" href="assets/mark.svg">
-<link rel="stylesheet" href="style.css?v=3">
-<script defer src="app.js?v=3"></script>
+<link rel="stylesheet" href="style.css?v=5">
+<script defer src="app.js?v=5"></script>
 </head>
 <body>
 <header><div class="wrap bar">
 <a class="brand" href="#home"><img src="assets/mark.svg" width="43" height="43" alt=""><b dir="ltr">ElEmberator Keyboard</b></a>
-<nav><a href="#tour" data-ar="جولة">Tour</a><a href="#features" data-ar="المزايا">Features</a><a href="#install" data-ar="التثبيت">Installation</a><a href="#faq" data-ar="الأسئلة">FAQ</a></nav>
+<nav><a href="#tour" data-ar="جولة">Tour</a><a href="#features" data-ar="المزايا">Features</a><a href="#install" data-ar="التثبيت">Installation</a><a href="#gallery" data-ar="الصور">Gallery</a></nav>
+<button id="mode" aria-label="Toggle dark mode" data-ar-label="تبديل الوضع الداكن" aria-pressed="false" hidden>
+<svg class="moon" viewBox="0 0 24 24"><path d="M21 14A9.2 9.2 0 0 1 10 3a9.1 9.1 0 1 0 11 11Z"/></svg>
+<svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></svg>
+</button>
 <button id="language" hidden lang="ar"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span>العربية</span></button>
 </div></header>
 <main id="home">
@@ -40,7 +44,11 @@
 <button aria-pressed="false" data-franco="ezzayak" data-emoji="👋">إزيك</button>
 <button aria-pressed="false" data-franco="7abibi" data-emoji="💚">حبيبي</button>
 </div>
-<div class="keys"><img id="preview" src="assets/midnight-cyan.png" alt="Keyboard theme preview" data-ar-alt="معاينة مظهر لوحة المفاتيح"></div>
+<div class="keys" lang="ar" aria-hidden="true">
+<div class="symbolLine">! ؟ ، ” ’ : ( )</div><div class="letterRow"><span><sup>١</sup>ض</span><span><sup>٢</sup>ص</span><span><sup>٣</sup>ث</span><span><sup>٤</sup>ق</span><span><sup>٥</sup>ف</span><span><sup>٦</sup>غ</span><span><sup>٧</sup>ع</span><span><sup>٨</sup>ه</span><span><sup>٩</sup>خ</span><span><sup>٠</sup>ح</span><span><sup>د</sup>ج</span></div>
+<div class="letterRow"><span><sup>ئ</sup>ش</span><span><sup>ء</sup>س</span><span><sup>ى</sup>ي</span><span><sup>ـ</sup>ب</span><span><sup>ل</sup>ل</span><span><sup>أ</sup>ا</span><span><sup>إ</sup>ت</span><span><sup>آ</sup>ن</span><span><sup>؟</sup>م</span><span><sup>،</sup>ك</span><span><sup>؛</sup>ط</span></div>
+<div class="letterRow"><span><sup>~</sup>ذ</span><span><sup>؛</sup>د</span><span><sup>ؤ</sup>ز</span><span><sup>أ</sup>ر</span><span><sup>،</sup>و</span><span><sup>ئ</sup>ى</span><span><sup>آ</sup>ة</span><span><sup>؟</sup>ظ</span><span><sup>.</sup>ء</span><span class="erase">⌫</span></div>
+<div class="spaceRow"><span>١٢٣</span><span>☺</span><span>،</span><span>العربية</span><span>.</span><span>🌐</span><span>↵</span></div></div>
 </div>
 <div class="picker" hidden>
 <div id="themes" role="group" aria-label="Preview keyboard themes" data-ar-label="معاينة الثيمات">
@@ -48,9 +56,18 @@
 <button data-image="frost" aria-pressed="false"><span data-ar="جليدي">Frost</span></button>
 <button data-image="mocha-keyboard" aria-pressed="false"><span data-ar="موكا">Mocha</span></button>
 </div></div>
+<div class="fontPick">
+<label for="typeface" data-ar="الخط العربي">Arabic font</label>
+<select id="typeface" dir="ltr">
+<option value="IBM">IBM Plex Sans Arabic</option>
+<option value="Noto">Noto Kufi Arabic</option>
+<option value="Reem">Reem Kufi</option>
+<option value="Alexandria">Alexandria</option>
+</select>
+</div>
 </div>
 </section>
-<div class="wrap hint"><span data-ar="تجربة تفاعلية · اضغط على عبارة فوق المفاتيح لمعاينتها بالفرانكو.">Interactive demo · Tap a phrase above the keys to preview it in Franco.</span></div>
+<div class="wrap hint"><span data-ar="معاينة تفاعلية · اضغط على عبارة لرؤيتها بالفرانكو أو اختر خطًا لمقارنة شكل الحروف.">Interactive preview · Tap a phrase to see its Franco spelling, or choose a font to compare the Arabic letters.</span></div>
 <section id="tour" class="wrap">
 <div class="tourhead">
   <div><div class="kicker" data-ar="جولة داخل التطبيق">Inside the app</div>
@@ -68,20 +85,20 @@
 </div>
 <div id="slides" aria-live="polite">
   <div class="slide">
-    <div class="shot"><img src="assets/studio-typing-final.png" alt="Theme editor with live keyboard preview" data-ar-alt="محرر الثيمات مع معاينة لوحة المفاتيح"></div>
+    <div class="shot"><img data-screen="keyeditor" src="assets/keyeditor-light.png" alt="Theme editor with live keyboard preview" data-ar-alt="محرر الثيمات مع معاينة لوحة المفاتيح"></div>
     <div class="explain">
       <div class="kicker" dir="ltr">01 / 04</div>
       <h3 data-ar="صمّم لوحة مفاتيحك">Design your own keyboard</h3>
       <p data-ar="اختر صورة أو لونًا للخلفية، ثم عدّل شكل الأزرار وصوتها. راجع وضوح الحروف والمسافات في المعاينة قبل الحفظ.">Choose a photo or a solid color, then adjust how each key looks and sounds. The live preview lets you check contrast and spacing before saving.</p>
       <ol>
         <li data-ar="افتح الثيمات واختر إنشاء.">Open Themes and choose Create.</li>
-        <li data-ar="عدّل شكل الأزرار والخلفية.">Use Keys and Backdrop to adjust the style.</li>
+        <li data-ar="عدّل شكل الأزرار والخلفية.">Use Keys and Look to adjust the style.</li>
         <li data-ar="جرّب تأثيرات الكتابة واحفظ الثيم في تصاميمي.">Try the typing effects and save to My designs.</li>
       </ol>
     </div>
   </div>
   <div class="slide">
-    <div class="shot"><img src="assets/sticker-maker.png" alt="Sticker editor with a cat sticker and audio controls" data-ar-alt="محرر ملصقات مع ملصق قطة وأدوات للتحكم في الصوت"></div>
+    <div class="shot"><img data-screen="stickers" src="assets/stickers-light.png" alt="Sticker packs and sound labels" data-ar-alt="حزم الملصقات ومؤشرات الصوت"></div>
     <div class="explain">
       <div class="kicker" dir="ltr">02 / 04</div>
       <h3 data-ar="أضف صوتًا لملصقك">Give a sticker a voice</h3>
@@ -94,7 +111,7 @@
     </div>
   </div>
   <div class="slide">
-    <div class="shot"><img src="assets/clipboard-new.png" alt="Pinned notes and copied text in clipboard history" data-ar-alt="نصوص وملاحظات مثبّتة في سجل الحافظة"></div>
+    <div class="shot"><img data-screen="clips" src="assets/clips-light.png" alt="Clipboard appearance and color controls" data-ar-alt="إعدادات ألوان الحافظة ومظهرها"></div>
     <div class="explain">
       <div class="kicker" dir="ltr">03 / 04</div>
       <h3 data-ar="عباراتك المهمة في متناولك">Keep useful snippets close</h3>
@@ -102,12 +119,12 @@
       <ol>
         <li data-ar="اضغط مطولًا على مفتاح الحافظة لتفعيل السجل.">Hold the clipboard key to enable history.</li>
         <li data-ar="انسخ ملاحظة واضغط على الدبوس لتثبيتها.">Copy a note and tap its pin to keep it.</li>
-        <li data-ar="اضغط على صورة محفوظة لنسخها مجددًا، ثم الصقها في تطبيق يدعم الصور.">Tap a saved image to copy it again, then paste into a compatible app.</li>
+        <li data-ar="افتح مظهر الحافظة لتغيير الألوان وعدد الأعمدة.">Open Clipboard appearance to change the colors and number of columns.</li>
       </ol>
     </div>
   </div>
   <div class="slide">
-    <div class="shot"><img src="assets/arabic-art.png" alt="Arabic text rendered in heart emoji" data-ar-alt="نص عربي مرسوم برموز القلوب"></div>
+    <div class="shot"><img data-screen="art" src="assets/art-light.png" alt="Arabic text rendered in heart emoji" data-ar-alt="نص عربي مرسوم برموز القلوب"></div>
     <div class="explain">
       <div class="kicker" dir="ltr">04 / 04</div>
       <h3 data-ar="ارسم كلماتك بالإيموجي">Draw words with emoji</h3>
@@ -115,7 +132,7 @@
       <ol>
         <li data-ar="افتح مولّد نصوص الإيموجي وأدخل كلمة قصيرة.">Open Text Emoji Generator and enter a short word.</li>
         <li data-ar="اختر الإيموجي وحدّد الارتفاع.">Choose an emoji and set the height.</li>
-        <li data-ar="اختر العرض التلقائي للحفاظ على تناسق الحروف العربية المتصلة.">Use automatic width for joined Arabic letters.</li>
+        <li data-ar="اضغط لإدراج النتيجة أو اضغط مطولًا لنسخها.">Tap the result to insert it, or hold to copy.</li>
       </ol>
     </div>
   </div>
@@ -180,6 +197,43 @@
   </article>
 </div>
 </div></section>
+
+<section class="wrap gallery" id="gallery">
+<div class="tourhead"><div>
+<div class="kicker" data-ar="١٥ شاشة من الإصدار ٣.٠.٠">15 screens · Version 3.0.0</div>
+<h2 data-ar="استكشف التطبيق">Explore the app</h2>
+</div>
+<div class="arrows">
+<button id="earlier" aria-label="Previous screens" data-ar-label="الشاشات السابقة"><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+<button id="later" aria-label="Next screens" data-ar-label="الشاشات التالية"><svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+</div></div>
+<p data-ar="اسحب لتصفّح الشاشات واضغط للتكبير. بدّل المظهر من أعلى الصفحة لمشاهدة الوضعين الفاتح والداكن.">Swipe to browse, tap to enlarge, or switch the site appearance to see the app in light and dark modes.</p>
+<div class="filmstrip">
+<button><img loading="lazy" data-screen="welcome" src="assets/welcome-light.png" width="720" height="1600" alt=""><span data-ar="الترحيب">Welcome</span></button>
+<button><img loading="lazy" data-screen="dashboard" src="assets/dashboard-light.png" width="720" height="1600" alt=""><span data-ar="الرئيسية">Dashboard</span></button>
+<button><img loading="lazy" data-screen="languages" src="assets/languages-light.png" width="720" height="1600" alt=""><span data-ar="اللغات">Languages</span></button>
+<button><img loading="lazy" data-screen="settings" src="assets/settings-light.png" width="720" height="1600" alt=""><span data-ar="الإعدادات">Settings</span></button>
+<button><img loading="lazy" data-screen="type" src="assets/type-light.png" width="720" height="1600" alt=""><span data-ar="الكتابة">Typing</span></button>
+<button><img loading="lazy" data-screen="words" src="assets/words-light.png" width="720" height="1600" alt=""><span data-ar="الفرانكو والاقتراحات">Franco & suggestions</span></button>
+<button><img loading="lazy" data-screen="translate" src="assets/translate-light.png" width="720" height="1600" alt=""><span data-ar="الترجمة">Translation</span></button>
+<button><img loading="lazy" data-screen="gestures" src="assets/gestures-light.png" width="720" height="1600" alt=""><span data-ar="الإيماءات">Gestures</span></button>
+<button><img loading="lazy" data-screen="layout" src="assets/layout-light.png" width="720" height="1600" alt=""><span data-ar="التخطيط">Layout</span></button>
+<button><img loading="lazy" data-screen="themes" src="assets/themes-light.png" width="720" height="1600" alt=""><span data-ar="الثيمات">Themes</span></button>
+<button><img loading="lazy" data-screen="keyeditor" src="assets/keyeditor-light.png" width="720" height="1600" alt=""><span data-ar="محرّر الثيمات">Theme editor</span></button>
+<button><img loading="lazy" data-screen="motion" src="assets/motion-light.png" width="720" height="1600" alt=""><span data-ar="تأثيرات اللمس">Tap effects</span></button>
+<button><img loading="lazy" data-screen="clips" src="assets/clips-light.png" width="720" height="1600" alt=""><span data-ar="الحافظة">Clipboard</span></button>
+<button><img loading="lazy" data-screen="stickers" src="assets/stickers-light.png" width="720" height="1600" alt=""><span data-ar="حزم الملصقات">Sticker packs</span></button>
+<button><img loading="lazy" data-screen="art" src="assets/art-light.png" width="720" height="1600" alt=""><span data-ar="زخرفة الإيموجي">Emoji art</span></button>
+</div>
+<dialog id="viewer" aria-labelledby="caption">
+<div class="viewerTop"><b id="caption" aria-live="polite"></b><button id="dismiss" aria-label="Close" data-ar-label="إغلاق">×</button></div>
+<img id="large" alt="">
+<div class="arrows">
+<button id="prevShot" aria-label="Previous screen" data-ar-label="الشاشة السابقة"><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+<span id="position" dir="ltr"></span>
+<button id="nextShot" aria-label="Next screen" data-ar-label="الشاشة التالية"><svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+</div></dialog>
+</section>
 <section class="wrap" id="install"><div class="panel">
 <div><h2 data-ar="ابدأ الكتابة">Start typing</h2><a class="cta" href="https://github.com/ahmedmohamedbekhit1/elemberator-keyboard/releases/download/v3.0.0/alsarab-albaid-3.0.0-release.apk"><span data-ar="تحميل التطبيق">Download APK</span></a></div>
 <ol>

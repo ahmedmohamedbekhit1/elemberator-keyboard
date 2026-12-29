@@ -13,6 +13,8 @@
 
 Write **صباح الخير** in Arabic or **saba7 el kheir** in Franco, the style of writing Arabic with Latin letters and numbers. ElEmberator Keyboard lets you switch between the two as you type, review a translation before sending it, and keep frequently used phrases close at hand.
 
+[Browse 15 app screens in light and dark mode](https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/#gallery) · [جولة مصوّرة داخل التطبيق](https://ahmedmohamedbekhit1.github.io/elemberator-keyboard/?lang=ar#gallery)
+
 ## What you can do
 
 | Feature | How to use it |
